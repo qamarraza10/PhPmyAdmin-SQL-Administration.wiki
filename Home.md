@@ -50,20 +50,4 @@ mysql -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u feadmin 
 1. Run the command:
    mysql -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u feadmin -p
 2. Enter the password when prompted.
-
----
-
-## Key Differences Between Methods:
-
-| Feature                    | Method 1: `mysql_config_editor`                | Method 2: Direct Connection        |
-|----------------------------|-----------------------------------------------|-----------------------------------|
-| **Credential Storage**      | Securely stored and encrypted in `~/.mylogin.cnf` | Prompted on every connection     |
-| **Ease of Use**             | Simplifies repeated connections               | Requires credentials each time    |
-| **Security**                | Credentials encrypted and not exposed         | Credentials visible on the command line (except password) |
-| **Use Case**                | Frequent or regular database connections      | One-time or ad-hoc connections    |
-
----
-
-Both methods provide ways to connect to a MySQL database, but the choice depends on your use case. For frequent, secure connections, `mysql_config_editor` is ideal. For quick, one-time connections, using the direct command line approach works best.
-
 --- 
