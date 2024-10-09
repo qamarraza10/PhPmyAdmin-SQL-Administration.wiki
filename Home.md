@@ -1,7 +1,3 @@
-Sure! Here’s a version of the document formatted for a GitHub Wiki, without using code blocks for the commands.
-
----
-
 # Connecting to MySQL Database: Secure & Direct Methods
 
 This guide explains two methods for connecting to a MySQL database: using `mysql_config_editor` to store credentials securely for repeated use, and directly connecting by passing credentials via the command line.
