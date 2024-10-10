@@ -11,10 +11,10 @@
 * mysql --login-path=FinalEnt-1
 
 -- Create database by login into the PhPmyAdmin GUi Local host database on the browser
--- Then create a user and after the @ choose according to the scenario: 'localhost': The user can only connect from the local machine (i.e., the server where MySQL is running). '%': The user can connect from any host. 
+-- Then create a user and after the @ choose according to the scenario: 'localhost': The user can only connect from the local machine (i.e., the server where MySQL is running) '%': The user can connect from any host. 
 * CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
-
+*  GRANT ALL ON databasename.* to 'username'@'%;
 
 
 # Optional::
