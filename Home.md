@@ -1,4 +1,18 @@
+# Accessing MySQL database on server and creating a new user and granting permissions and linking user to database
 
+* Access server as a root account
+- Connect to the MYSQL server by the command if you are accessing it for first time and want to add a path: 
+* mysql_config_editor set --login-path=finalent-1 -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u fpadmin -p
+
+- Connect to the MYSQL server by the command and enter password if you already access it before and already added the path: 
+* mysql -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u feadmin -p
+
+- enter the login path of the database you want to connect
+* mysql --login-path=FinalEnt-1
+
+-- Create database by login into the PhPmyAdmin GUi Local host database on the browser
+-- Then create a user and after the @ choose according to the scenario: 'localhost': The user can only connect from the local machine (i.e., the server where MySQL is running). '%': The user can connect from any host. 
+* CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 
 
