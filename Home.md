@@ -1,4 +1,10 @@
-# Connecting to MySQL Database: Secure & Direct Methods
+
+
+
+
+
+# Optional::
+## Connecting to MySQL Database: Secure & Direct Methods
 
 This guide explains two methods for connecting to a MySQL database: using `mysql_config_editor` to store credentials securely for repeated use, and directly connecting by passing credentials via the command line.
 
