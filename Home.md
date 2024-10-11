@@ -1,4 +1,4 @@
-# Accessing a MySQL database on a server, creating a new user, granting permissions, and linking the user to a database.
+# ## ✓ Accessing a MySQL database on a server, creating a new user, granting permissions, and linking the user to a database.
 
 # Accessing MySQL Database on Server
 
