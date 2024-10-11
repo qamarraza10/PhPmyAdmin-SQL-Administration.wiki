@@ -3,10 +3,10 @@
 * Access server as a root account 
 
 --/ Connect to the MYSQL server by the command if you are accessing it for first time and also want to add a path:
-* mysql_config_editor set --login-path=nameofdatabaseserver -h pathofdatabaseserver -u dbadminusername -p
+* mysql_config_editor set --login-path=nameofdatabaseserverinaws -h pathofdatabaseserverinaws -u dbadminusername -p
 
 --/ Connect to the MYSQL server by command and enter password if you already access it before and already added path: 
-* mysql -h pathofdatabaseserver -u dbadminusername -p
+* mysql -h pathofdatabaseserverinaws -u dbadminusername -p
 
 --/ enter the login path of the database you want to connect that you set for first time when you created a login path
 * mysql --login-path=nameofdatabaseserver
