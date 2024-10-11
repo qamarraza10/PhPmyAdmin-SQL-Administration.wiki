@@ -1,6 +1,7 @@
 # Accessing MySQL database on server and creating a new user and granting permissions and linking user to database
 
-* Access server as a root account
+* Access server as a root account 
+
 --/ Connect to the MYSQL server by the command if you are accessing it for first time and want to add a path: 
 * mysql_config_editor set --login-path=finalent-1 -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u fpadmin -p
 
