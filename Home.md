@@ -2,14 +2,14 @@
 
 * Access server as a root account 
 
---/ Connect to the MYSQL server by the command if you are accessing it for first time and want to add a path: 
-* mysql_config_editor set --login-path=finalent-1 -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u fpadmin -p
+--/ Connect to the MYSQL server by the command if you are accessing it for first time and also want to add a path:
+* mysql_config_editor set --login-path=nameofdatabaseserver -h pathofdatabaseserver -u dbadminusername -p
 
 --/ Connect to the MYSQL server by command and enter password if you already access it before and already added path: 
-* mysql -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u feadmin -p
+* mysql -h pathofdatabaseserver -u dbadminusername -p
 
---/ enter the login path of the database you want to connect
-* mysql --login-path=FinalEnt-1
+--/ enter the login path of the database you want to connect that you set for first time when you created a login path
+* mysql --login-path=nameofdatabaseserver
 
 --/ Create database by login into the PhPmyAdmin GUi Local host database on the browser
 
