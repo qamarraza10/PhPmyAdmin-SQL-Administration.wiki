@@ -1,4 +1,58 @@
-# Accessing MySQL database on server and creating a new user and granting permissions and linking user to database
+# Accessing a MySQL database on a server, creating a new user, granting permissions, and linking the user to a database.
+
+# Accessing MySQL Database on Server
+
+This guide provides a comprehensive step-by-step process for accessing a MySQL database on a server, creating a new user, granting permissions, and linking that user to a specific database.
+
+## Table of Contents
+- [1. Accessing the Server](#1-accessing-the-server)
+- [2. Connecting to MySQL](#2-connecting-to-mysql)
+  - [First Time Access](#first-time-access)
+  - [Subsequent Access](#subsequent-access)
+  - [Accessing Using Login Path](#accessing-using-login-path)
+- [3. Checking Existing Users](#3-checking-existing-users)
+- [4. Creating a Database User](#4-creating-a-database-user)
+- [5. Granting Permissions](#5-granting-permissions)
+
+## 1. Accessing the Server
+- Log in to the server as the root account.
+
+## 2. Connecting to MySQL
+
+### First Time Access
+If you are accessing the MySQL server for the first time and want to set a path:
+- Execute the following command to create a login path:
+  - `mysql_config_editor set --login-path=nameofdatabaseserverinaws -h pathofdatabaseserverinaws -u dbadminusername -p`
+
+### Subsequent Access
+If you have previously connected to the server and set a login path:
+- Use the following command to connect to MySQL:
+  - `mysql -h pathofdatabaseserverinaws -u dbadminusername -p`
+
+### Accessing Using Login Path
+If you created a login path and wish to connect using it:
+- Use the command:
+  - `mysql --login-path=nameofdatabaseserver`
+
+## 3. Checking Existing Users
+Before creating a new user, you may want to check the existing users on the MySQL server:
+- Run the following command:
+  - `SELECT user, host FROM mysql.user;`
+
+## 4. Creating a Database User
+To create a new user, you can either use the command line or the phpMyAdmin GUI. If using the command line:
+- Use the following command to create a new user:
+  - `CREATE USER 'username'@'host' IDENTIFIED BY 'password';`
+- Choose the appropriate value for `host`:
+  - Use `'localhost'` to allow connections only from the local machine (i.e., the server where MySQL is running).
+  - Use `'%'` to allow connections from any host.
+
+## 5. Granting Permissions
+After creating the user, you need to grant permissions for the database:
+- Execute the command to grant permissions:
+  - `GRANT ALL ON databasename.* TO 'db_username'@'%';`
+- Replace `databasename` with the name of your specific database and `db_username` with the username you just created.
+----------------------------------
 
 * Access server as a root account 
 
