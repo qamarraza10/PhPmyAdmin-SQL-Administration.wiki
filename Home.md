@@ -54,7 +54,7 @@ After creating the user, you need to grant permissions for the database:
 - Replace `databasename` with the name of your specific database and `db_username` with the username you just created.
 ----------------------------------
 
-* Access server as a root account 
+* Rough document Info to Access server as a root account 
 
 --/ Connect to the MYSQL server by the command if you are accessing it for first time and also want to add a path:
 * mysql_config_editor set --login-path=nameofdatabaseserverinaws -h pathofdatabaseserverinaws -u dbadminusername -p
