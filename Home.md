@@ -13,7 +13,12 @@
 
 --/ Create database by login into the PhPmyAdmin GUi Local host database on the browser
 
+--/ TO check list of already existing users
+* SELECT user, host FROM mysql.user;
+
 --/ Then create a user and after the @ choose according to the scenario: 'localhost': The user can only connect from the local machine (i.e., the server where MySQL is running) '%': The user can connect from any host. 
+
+
 * CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 *  GRANT ALL ON databasename.* to 'db_username'@'%;
