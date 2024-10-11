@@ -5,7 +5,7 @@
 --/ Connect to the MYSQL server by the command if you are accessing it for first time and want to add a path: 
 * mysql_config_editor set --login-path=finalent-1 -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u fpadmin -p
 
---/ Connect to the MYSQL server by the command and enter password if you already access it before and already added the path: 
+--/ Connect to the MYSQL server by command and enter password if you already access it before and already added path: 
 * mysql -h finalent-1.cluster-ck4as4ugzudr.ap-east-1.rds.amazonaws.com -u feadmin -p
 
 --/ enter the login path of the database you want to connect
